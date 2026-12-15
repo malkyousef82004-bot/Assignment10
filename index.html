@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيق الطقس</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>تطبيق الطقس</h1>
+    <p class="subtitle">ابحث عن مدينة لمعرفة حالة الطقس الحالية</p>
+
+    
+    <form id="searchForm" class="search-box">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="اكتب اسم المدينة (مثلاً: London أو Gaza أو Tokyo)..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">بحث</button>
+    </form>
+
+    
+    <div id="statusMsg" class="status-msg"></div>
+    <section id="weatherResult" class="weather-card hidden"></section>
+
+    
+    <section class="history-section">
+      <div class="history-header">
+        <h2>عمليات البحث الأخيرة</h2>
+        <button type="button" id="clearHistoryBtn" class="clear-btn">مسح السجل</button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
